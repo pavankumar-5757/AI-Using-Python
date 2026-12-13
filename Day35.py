@@ -1,0 +1,21 @@
+import numpy as np
+a = np.array([3, 4])
+l1 = np.linalg.norm(a, ord = 1)
+l2 = np.linalg.norm(a, ord = 2)
+print("L1 Norm:", l1)
+print("L2 Norm:", l2)
+
+b = np.array([2, 3])
+c = np.array([5, 7])
+dis1 = np.linalg.norm(b - c)
+dis2 = np.sum(np.abs(b - c))
+print("Euclidean Distance:", dis1)
+print("Manhattan Distance:", dis2)
+
+d = np.array([1, 2, 3])
+e = np.array([2, 4, 6])
+dot_product = np.dot(d, e)
+norm_d = np.linalg.norm(d)
+norm_e = np.linalg.norm(e)
+similarity = dot_product/(norm_d * norm_e)
+print("Cosine Similarity:", similarity)
